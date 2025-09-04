@@ -1,0 +1,61 @@
+# Binaries
+tandm
+tandm-*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binaries
+*.test
+
+# Output of go build
+*.out
+
+# Go workspace files
+go.work
+go.work.sum
+
+# C++ build artifacts
+cpp/build/
+*.o
+*.a
+*.obj
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Distribution files
+dist/
+*.tar.gz
+*.zip
+
+# Environment files
+.env
+.env.local
+
+# Temporary files
+tmp/
+temp/
+
+# Coverage files
+coverage.out
+coverage.html
+
+# Node modules (if any frontend tooling is added)
+node_modules/
+
+# Build caches
+.cache/
